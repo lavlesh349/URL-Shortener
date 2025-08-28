@@ -1,0 +1,13 @@
+URL Shortener
+
+design a url shortner service that takes in a valid url and returns a shortened url, redirecting the user to the previously provided URL.
+
+also keep tarck of total visits/clicks on the Url.
+
+routes
+
+POST /url- Generate a new short url and returns the shortened url in the format example.com/random-id.
+
+GET /url/:id - Redirect the user to the original URL.
+
+GEt /Url/Analytics/:id - Returns the clicks for the Provided short id
