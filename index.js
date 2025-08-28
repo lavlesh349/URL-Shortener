@@ -5,7 +5,7 @@ const app = express();
 const PORT = 8000;
 
 // connection
-ConnectMongodb('mongodb://localhost:27017/')
+ConnectMongodb('mongodb://localhost:27017/URL-Shortener')
     .then(() => console.log("Database connected"))
     .catch((err) => console.log("error occured while connecting", err));
 
